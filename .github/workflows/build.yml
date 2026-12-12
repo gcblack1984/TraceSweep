@@ -60,6 +60,22 @@ jobs:
           name: TraceSweep-msix
           path: dist/*.msix
 
+      - name: Prova di installazione e avvio del pacchetto
+        shell: pwsh
+        run: |
+          $extra = @()
+          if (Select-String -Path store/identita.json -Pattern INSERIRE -Quiet) { $extra += "-UsaIdentitaDiProva" }
+          ./store/build_msix.ps1 -SaltaCompilazione -FirmaDiProva @extra
+          $pkg = Get-AppxPackage | Where-Object { $_.Name -like "*TraceSweep*" } | Select-Object -First 1
+          if (-not $pkg) { throw "Il pacchetto non risulta installato." }
+          Write-Host "Installato: $($pkg.PackageFullName)"
+          Start-Process "shell:AppsFolder\$($pkg.PackageFamilyName)!TraceSweep"
+          Start-Sleep -Seconds 12
+          $p = Get-Process TraceSweep -ErrorAction SilentlyContinue
+          if (-not $p) { throw "TraceSweep installato dal pacchetto non si è avviato." }
+          Write-Host "TraceSweep avviato dal pacchetto MSIX (PID $($p.Id -join ', '))."
+          $p | Stop-Process -Force
+
       - name: Release
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2

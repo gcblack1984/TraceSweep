@@ -97,6 +97,11 @@ Passo "Indice delle risorse (resources.pri)"
 $config = Join-Path $Radice "build\priconfig.xml"
 & $makepri createconfig /cf $config /dq it-IT /pv 10.0.0 /o | Out-Host
 if ($LASTEXITCODE) { throw "makepri createconfig non riuscito." }
+# un solo resources.pri con tutte le scale: senza questo makepri divide le risorse
+# in file separati, pensati per i bundle, e Windows userebbe solo le immagini al 100%
+[xml]$cfg = Get-Content $config -Raw
+$pk = $cfg.resources.SelectSingleNode("packaging")
+if ($pk) { [void]$cfg.resources.RemoveChild($pk); $cfg.Save($config) }
 & $makepri new /pr $Build /cf $config /mn (Join-Path $Build "AppxManifest.xml") /of (Join-Path $Build "resources.pri") /o | Out-Host
 if ($LASTEXITCODE) { throw "makepri new non riuscito." }
 
