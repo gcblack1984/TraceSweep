@@ -46,6 +46,20 @@ jobs:
           name: TraceSweep-windows
           path: TraceSweep-*-windows.zip
 
+      - name: Pacchetto MSIX per il Microsoft Store
+        shell: pwsh
+        run: |
+          if (Select-String -Path store/identita.json -Pattern INSERIRE -Quiet) {
+            ./store/build_msix.ps1 -SaltaCompilazione -UsaIdentitaDiProva
+          } else {
+            ./store/build_msix.ps1 -SaltaCompilazione
+          }
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TraceSweep-msix
+          path: dist/*.msix
+
       - name: Release
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2

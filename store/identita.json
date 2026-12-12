@@ -1,0 +1,7 @@
+{
+  "_istruzioni": "Copia i tre valori da Partner Center > TraceSweep > Gestione prodotto > Identità del prodotto. Versione: quattro numeri, l'ultimo deve restare 0.",
+  "nome_pacchetto": "INSERIRE.Package/Identity/Name",
+  "editore": "CN=INSERIRE-Package/Identity/Publisher",
+  "nome_editore": "Giovanni Ciccarese",
+  "versione": "1.3.0.0"
+}
