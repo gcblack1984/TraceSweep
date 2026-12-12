@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# file prodotti dal programma durante le prove
+*_pulito*.docx
+*_pulito*.xlsx
+*_pulito*.pptx
+report_pulizia_*.txt
+report_testo_nascosto_*.txt
+
+# sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*

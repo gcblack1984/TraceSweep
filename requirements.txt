@@ -1,0 +1,3 @@
+# Necessaria solo per trascinare i file nella finestra.
+# Senza, il programma funziona con i pulsanti Aggiungi file / Aggiungi cartella.
+tkinterdnd2>=0.4
