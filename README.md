@@ -78,6 +78,10 @@ python tracesweep.py
 
 Le release vengono compilate anche in automatico da GitHub Actions quando si pubblica un tag `v*` (vedi [`.github/workflows/build.yml`](.github/workflows/build.yml)).
 
+## Microsoft Store
+
+Il pacchetto MSIX, le immagini e i testi per lo Store sono nella cartella `store`. La procedura completa è in [docs/PUBBLICAZIONE_STORE.md](docs/PUBBLICAZIONE_STORE.md).
+
 ## Test
 
 ```bat
@@ -100,8 +104,10 @@ icona.ico              icona dell'eseguibile
 assets/                icona in PNG
 docs/                  guida e immagini
 esempi/                documenti di prova con elementi nascosti e firme AI fittizie
+store/                 manifesto MSIX, immagini, script e materiale per il Microsoft Store
+build_msix.bat         creazione del pacchetto MSIX
 tests/                 test automatici
-tools/                 script per rigenerare esempi e icona
+tools/                 script per rigenerare esempi, icona e immagini dello Store
 ```
 
 ## Licenza
