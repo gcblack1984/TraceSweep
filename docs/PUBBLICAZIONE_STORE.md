@@ -24,7 +24,7 @@ Dentro la pagina di TraceSweep apri Gestione prodotto, poi Identità del prodott
 {
   "nome_pacchetto": "12345GiovanniCiccarese.TraceSweep",
   "editore": "CN=XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
-  "nome_editore": "Giovanni Ciccarese",
+  "nome_editore": "CICCARESE Giovanni",
   "versione": "1.3.0.0"
 }
 ```
@@ -35,7 +35,7 @@ Dentro la pagina di TraceSweep apri Gestione prodotto, poi Identità del prodott
 | Package/Identity/Publisher | `editore` |
 | Package/Properties/PublisherDisplayName | `nome_editore` |
 
-L'editore e il nome editore sono gli stessi delle altre tue app. La versione ha quattro numeri e l'ultimo deve restare 0: per ogni aggiornamento successivo aumenta uno dei primi tre (1.3.1.0, 1.4.0.0 e così via).
+L'editore e il nome editore sono gli stessi delle altre tue app. Il nome editore va copiato esattamente come appare in Partner Center, con maiuscole e ordine di nome e cognome: se non coincide, il caricamento del pacchetto viene rifiutato con l'errore "PublisherDisplayName ... non corrisponde al nome visualizzato dell'editore". La versione ha quattro numeri e l'ultimo deve restare 0: per ogni aggiornamento successivo aumenta uno dei primi tre (1.3.1.0, 1.4.0.0 e così via).
 
 Puoi modificare il file direttamente sul sito di GitHub con la matita in alto a destra.
 
