@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TraceSweep · Informativa sulla privacy</title>
+<meta name="description" content="Informativa sulla privacy dell'app TraceSweep per Windows.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --fondo: #FFF8F1; --testo: #1A1A1A; --secondario: #5B5B5B; --accento: #14202E; --blu: #2F80ED; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fondo); color: var(--testo);
+         font: 17px/1.65 "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 36px; }
+  .icona { width: 56px; height: 56px; border-radius: 14px; background: var(--accento);
+           display: grid; place-items: center; flex: none; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0; }
+  .sotto { color: var(--secondario); margin: 4px 0 0; font-size: 15px; }
+  h2 { font-size: 20px; margin: 36px 0 8px; }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 22px; }
+  a { color: var(--blu); }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #E8DCCF; color: var(--secondario); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="icona" aria-hidden="true">
+      <svg width="34" height="34" viewBox="0 0 34 34">
+        <path d="M7 4h13l6 6v20H7z" fill="#EEF3F8"/>
+        <path d="M20 4v6h6z" fill="#B9C7D6"/>
+        <path d="M10 14h12M10 18h8M10 22h12" stroke="#9FB3C8" stroke-width="2"/>
+        <circle cx="23" cy="24" r="5" fill="none" stroke="#2F80ED" stroke-width="2.6"/>
+        <path d="M26.5 27.5l4 4" stroke="#2F80ED" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div>
+      <h1>Informativa sulla privacy di TraceSweep</h1>
+      <p class="sotto">Ultimo aggiornamento: 12 dicembre 2026</p>
+    </div>
+  </header>
+
+  <p>TraceSweep è un'applicazione per Windows che toglie i metadati dai documenti Office e cerca testo nascosto e firme di contenuti generati da AI. Questa pagina descrive come l'applicazione tratta i dati.</p>
+
+  <h2>Nessun dato raccolto</h2>
+  <p>TraceSweep non raccoglie, non conserva e non trasmette dati personali. Non usa account, non contiene pubblicità, non invia statistiche d'uso né segnalazioni di errore e non si collega a Internet.</p>
+
+  <h2>Documenti elaborati</h2>
+  <p>L'applicazione legge solo i file che scegli o trascini nella sua finestra. L'elaborazione avviene interamente sul tuo computer e nessun contenuto viene inviato a server dello sviluppatore o di terzi.</p>
+  <ul>
+    <li>La ricerca di testo nascosto e firme AI legge i file senza modificarli.</li>
+    <li>La pulizia crea una copia del documento con il suffisso <code>_pulito</code>; il file originale non viene modificato.</li>
+    <li>Se attivi il report, viene salvato un file di testo con l'esito e l'impronta SHA-256 dei file, nella cartella che indichi o in quella del primo file elaborato.</li>
+  </ul>
+  <p>Copie pulite e report restano sul tuo computer e puoi cancellarli in qualsiasi momento.</p>
+
+  <h2>Collegamenti esterni</h2>
+  <p>Il report può citare siti esterni, come quelli per verificare le firme delle immagini AI. TraceSweep non li apre da sé: se scegli di visitarli, valgono le informative dei rispettivi gestori.</p>
+
+  <h2>Microsoft Store</h2>
+  <p>Se installi TraceSweep dal Microsoft Store, Microsoft può raccogliere dati relativi al download e all'installazione secondo la propria informativa sulla privacy. Lo sviluppatore riceve da Partner Center solo statistiche aggregate e anonime, come il numero di installazioni.</p>
+
+  <h2>Minori</h2>
+  <p>TraceSweep non raccoglie dati di alcun utente, compresi i minori di 14 anni.</p>
+
+  <h2>Modifiche</h2>
+  <p>Eventuali modifiche a questa informativa saranno pubblicate su questa pagina con la nuova data di aggiornamento.</p>
+
+  <h2>Contatti</h2>
+  <p>Titolare: Giovanni Ciccarese. Per domande su questa informativa: <a href="mailto:giovanni.ciccarese84@gmail.com">giovanni.ciccarese84@gmail.com</a>. Segnalazioni sul programma: <a href="https://github.com/gcblack1984/TraceSweep/issues">github.com/gcblack1984/TraceSweep/issues</a>.</p>
+
+  <footer>
+    <a href="https://www.giovanniciccarese.it">www.giovanniciccarese.it</a>
+  </footer>
+</main>
+</body>
+</html>

@@ -63,8 +63,8 @@ jobs:
       - name: Prova di installazione e avvio del pacchetto
         shell: pwsh
         run: |
-          $extra = @()
-          if (Select-String -Path store/identita.json -Pattern INSERIRE -Quiet) { $extra += "-UsaIdentitaDiProva" }
+          $extra = @{}
+          if (Select-String -Path store/identita.json -Pattern INSERIRE -Quiet) { $extra.UsaIdentitaDiProva = $true }
           ./store/build_msix.ps1 -SaltaCompilazione -FirmaDiProva @extra
           $pkg = Get-AppxPackage | Where-Object { $_.Name -like "*TraceSweep*" } | Select-Object -First 1
           if (-not $pkg) { throw "Il pacchetto non risulta installato." }
