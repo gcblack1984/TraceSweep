@@ -25,7 +25,9 @@ Le immagini di questa guida sono state create avviando il programma sui file del
 
 ## Installazione
 
-Scarica dalla pagina [Releases](https://github.com/gcblack1984/TraceSweep/releases) il file `TraceSweep-<versione>-windows.zip`, estrailo dove preferisci e apri `TraceSweep.exe` dentro la cartella `TraceSweep`.
+TraceSweep si installa gratuitamente dal [Microsoft Store](https://apps.microsoft.com/detail/9NKJH3GP5PSH). Gli aggiornamenti arrivano in automatico.
+
+Chi preferisce la versione portatile, senza installazione, scarica dalla pagina [Releases](https://github.com/gcblack1984/TraceSweep/releases) il file `TraceSweep-<versione>-windows.zip`, estrailo dove preferisci e apri `TraceSweep.exe` dentro la cartella `TraceSweep`.
 
 La cartella contiene l'eseguibile e la sottocartella `librerie`, con le librerie già decompresse: per questo l'avvio è immediato. Se sposti il programma, sposta sempre la cartella intera, perché l'exe da solo non parte.
 

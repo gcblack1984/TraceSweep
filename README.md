@@ -10,8 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/gcblack1984/TraceSweep/releases">Scarica</a> ·
+  <a href="https://apps.microsoft.com/detail/9NKJH3GP5PSH">Microsoft Store</a> ·
+  <a href="https://github.com/gcblack1984/TraceSweep/releases">Versione portatile</a> ·
   <a href="docs/GUIDA.md">Guida</a> ·
+  <a href="docs/TraceSweep-guida.pdf">Guida PDF</a> ·
   <a href="CHANGELOG.md">Novità</a>
 </p>
 
@@ -39,6 +41,10 @@ Nelle immagini dentro i documenti, o in file PNG, JPEG e WebP singoli, legge le 
 Ogni operazione può salvare un report di testo con l'impronta SHA-256 dei file elaborati.
 
 ## Installazione
+
+Il modo più semplice è installarlo dal [Microsoft Store](https://apps.microsoft.com/detail/9NKJH3GP5PSH): si aggiorna da solo e non serve confermare avvisi di sicurezza.
+
+In alternativa c'è la versione portatile, senza installazione:
 
 1. Scarica `TraceSweep-<versione>-windows.zip` dalla pagina [Releases](https://github.com/gcblack1984/TraceSweep/releases).
 2. Estrai lo zip e apri `TraceSweep\TraceSweep.exe`.
